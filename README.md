@@ -1,6 +1,6 @@
 # Qasim Khan
 
-**Research Engineer at Datadog · ML systems, LLM inference, and GPU performance**
+**AI Research Engineer · ML systems, LLM inference, and GPU performance**
 
 My main interests are making model inference faster and cheaper, reliably. My current work spans LLM serving, GPU kernel optimization, and automated performance optimization. Some things I’d like to learn more about are RL Training & Rollouts as well as formal verification of GPU kernels. 
 
